@@ -9,7 +9,8 @@ class Item(BaseModel):
     description: str | None = Field(default=None, min_length=0, max_length=200)
 # In this example:
 
-# name is a required string (indicated by ... as the default value) that must be between 3 and 50 characters long.
+
+# Name is a required string (indicated by ... as the default value) that must be between 3 and 50 characters long.
 # description is an optional string (| None and default=None) with a maximum length of 200 characters.
 # 2. Numeric Range Constraints:
 
